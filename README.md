@@ -28,7 +28,7 @@ An Excel project analysing financial transaction data.
 - **Tools:** Excel, Pivot Tables, Dashboard
 - **What I did:** Cleaned the data, built pivot tables, and created an interactive dashboard
 - **Key insights:** _add 2–3 findings here_
-- 🔗 [View project](#) <!-- replace with repo link -->
+- 🔗 [View project](#) <https://github.com/sangeethasunil-08/EXCEL-PROJECT#excel-project>
 
 ![Finance Dashboard](screenshots/finance-dashboard.png)
 
