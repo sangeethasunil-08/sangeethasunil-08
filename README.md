@@ -37,15 +37,15 @@ A Power BI dashboard exploring weather data.
 - **Tools:** Power BI
 - **What I did:** _add the data source, measures and visuals you built_
 - **Key insights:** _add 2–3 findings here_
-- 🔗 [View project](#) <!-- replace with repo link -->
+- 🔗 [View project](#) <https://github.com/sangeethasunil-08/POWER-BI-PROJECT#power-bi-project>
 
-![Weather Dashboard](screenshots/weather-dashboard.png)
+![Weather Dashboard]()
 
 ---
 
 ## 📫 Let's connect
-- 💼 LinkedIn: _add your link_
-- 📧 Email: _add your email_
+- 💼 LinkedIn: www.linkedin.com/in/sangeetha-p-dataanalyst
+- 📧 Email: sangeetha984644@gmail.com
 
 ---
 
